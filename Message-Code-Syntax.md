@@ -3,8 +3,9 @@ Each message logged to console will start with a specific code. This is mainly u
 DSM[unique number] - [message]
 ```
 Below is the list of all codes and their corresponding meaning:
-
+```
 DSM00 : entered commonSetup
 DSM01 : entered ServerStarting
 DSM02 : entered ClientSetup
 DSM03 : starting language file generation, output is in generated/resources/assets/diskssimplemagic/lang
+```
